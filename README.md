@@ -4,15 +4,6 @@ A comprehensive repository dedicated to implementing and understanding Machine L
 
 ## 📚 Topics Covered
 
-### Data Preprocessing
-
-* Handling Missing Values
-* Encoding Categorical Variables
-* Feature Scaling
-* Feature Engineering
-* Train-Test Split
-* Cross Validation
-
 ### Supervised Learning
 
 * Linear Regression
