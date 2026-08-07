@@ -71,7 +71,6 @@ A comprehensive repository dedicated to implementing and understanding Machine L
 * CatBoost
 
 ## 🎯 Purpose
-
 This repository is created to strengthen Machine Learning fundamentals through practical implementations, algorithm exploration, and hands-on experimentation.
 
 ## 📌 Prerequisites
